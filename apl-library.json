@@ -1,20 +1,20 @@
 {
-  "name": "magic_wormhole",
-  "package": "magic-wormhole",
-  "version": "1.0.0",
-  "title": "مكتبة magic_wormhole — مكتبة wormhole للغة APL للغة APL",
-  "description": "مكتبة wormhole للغة APL. كلمات عربية للغة APL تلف حزمة wormhole.",
-  "entry": "magic_wormhole_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "magic-wormhole"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "magic_wormhole"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-magic_wormhole"
+ "name": "magic_wormhole",
+ "package": "magic-wormhole",
+ "version": "1.0.0",
+ "title": "مكتبة magic_wormhole للغة APL",
+ "description": "مكتبة wormhole للغة APL. كلمات عربية للغة APL تلف حزمة wormhole.",
+ "entry": "magic_wormhole_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "magic-wormhole"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "magic_wormhole"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-magic_wormhole"
 }
